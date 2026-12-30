@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    // Example only — delete servers you don't use, or remove this file.
+    // Docs: https://code.claude.com/docs/en/mcp
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."]
+    }
+  }
+}
